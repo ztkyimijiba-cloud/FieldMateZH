@@ -1,0 +1,16 @@
+/build/
+/dist/
+/work/
+/ProgramR3/
+*.exe
+*.dll
+*.resources
+*.pdb
+*.log
+*.zip
+*.rar
+*.7z
+*.bak
+*.user
+.env*
+.vs/
